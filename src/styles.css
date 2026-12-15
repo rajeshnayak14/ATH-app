@@ -1108,6 +1108,26 @@ main:focus {
   transform: translate(3px, -3px);
 }
 
+/* When the last row has fewer cards than columns, the last card stretches to
+   fill it, so the sheet never shows an empty cell. */
+@media (min-width: 901px) {
+  .ledger__cell:last-child:nth-child(3n + 1) {
+    grid-column: 1 / -1;
+    min-height: 0;
+  }
+
+  .ledger__cell:last-child:nth-child(3n + 2) {
+    grid-column: span 2;
+  }
+}
+
+@media (min-width: 581px) and (max-width: 900px) {
+  .ledger__cell:last-child:nth-child(odd) {
+    grid-column: 1 / -1;
+    min-height: 0;
+  }
+}
+
 @media (max-width: 900px) {
   .ledger {
     grid-template-columns: repeat(2, 1fr);

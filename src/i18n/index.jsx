@@ -123,6 +123,8 @@ export function Rich({ text }) {
         return label;
       }
 
-      return part;
+      // A translation can lose one of a pair of asterisks. A lone marker is
+      // never meant to be read, so drop it rather than show it to visitors.
+      return part.replaceAll('*', '');
     });
 }

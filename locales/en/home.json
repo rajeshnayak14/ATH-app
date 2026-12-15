@@ -66,6 +66,10 @@
       "funding": {
         "title": "Funding programs",
         "text": "Grants, loans and tax credits that are open to small businesses."
+      },
+      "taxes": {
+        "title": "Tax obligations",
+        "text": "See which income, sales and payroll taxes apply to your business."
       }
     }
   },
