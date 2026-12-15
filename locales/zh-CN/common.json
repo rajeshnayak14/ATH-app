@@ -1,0 +1,40 @@
+{
+  "siteTitle": "创办、运营和发展您的企业",
+  "skipLink": "跳至内容",
+  "homeLink": "首页",
+  "topbar": {
+    "hours": "顾问服务时间为周一至周五，上午9点至下午5点。",
+    "updates": "获取更新"
+  },
+  "language": {
+    "label": "语言"
+  },
+  "nav": {
+    "label": "主菜单",
+    "learn": "学习",
+    "funding": "资金",
+    "updates": "更新",
+    "login": "登录",
+    "getStarted": "开始使用",
+    "myGuide": "我的指南",
+    "menu": "菜单",
+    "close": "关闭"
+  },
+  "footer": {
+    "word": "正常营业。",
+    "about": "从最初的想法到第十份年度报告，为企业经营的每个阶段提供通俗易懂的帮助。",
+    "label": "页脚菜单",
+    "contact": "联系顾问",
+    "email": "Email updates",
+    "legal": "仅供一般参考，不构成法律或税务建议。",
+    "top": "返回顶部"
+  },
+  "notFound": {
+    "pageTitle": "页面未找到",
+    "label": "错误 404",
+    "title": "本页面已于今日关闭。",
+    "lead": "地址可能输入错误，或者页面可能已移动。",
+    "home": "返回首页",
+    "guides": "浏览所有指南"
+  }
+}

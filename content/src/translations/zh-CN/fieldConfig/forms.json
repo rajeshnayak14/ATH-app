@@ -1,0 +1,18 @@
+{
+  "validation": {
+    "required": "此字段是必需的。",
+    "email": "Enter a valid email address, such as name@example.com."
+  },
+  "subscribe": {
+    "emailLabel": "电子邮件",
+    "emailPlaceholder": "you@example.com",
+    "submit": "报名",
+    "success": "感谢您的注册。注意：此表格尚未连接到邮件服务，因此尚未发送任何内容。"
+  },
+  "login": {
+    "emailLabel": "电子邮件",
+    "passwordLabel": "密码",
+    "submit": "登录",
+    "notConnected": "登录尚未连接。将此表单指向您的身份验证服务以使其生效。"
+  }
+}
