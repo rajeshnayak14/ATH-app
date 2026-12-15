@@ -1,0 +1,20 @@
+{
+  "pageTitle": "Updates",
+  "label": "Updates",
+  "title": "What's *new.*",
+  "lead": "Funding rounds, filing deadlines, events and rule changes that affect small businesses, newest first.",
+  "filterLabel": "Filter updates by topic",
+  "all": "All",
+  "categories": {
+    "grants": "Grants and Resources",
+    "rules": "Rules and Regulations",
+    "events": "Events"
+  },
+  "shown": "Updates shown:",
+  "empty": "No updates in this category yet.",
+  "subscribe": {
+    "label": "Newsletter",
+    "title": "Get updates *by email.*",
+    "text": "One short message when a new deadline, grant or rule change is posted. Unsubscribe at any time."
+  }
+}

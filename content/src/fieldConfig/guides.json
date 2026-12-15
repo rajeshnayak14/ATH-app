@@ -1,0 +1,201 @@
+{
+  "plan": {
+    "title": "Write a simple business plan",
+    "summary": "Decide what you sell, who buys it and what it costs to run.",
+    "items": [
+      "Describe your product or service in two or three sentences.",
+      "Name your first customers and how they will find you.",
+      "List startup costs: equipment, deposits, licenses, inventory and marketing.",
+      "Estimate monthly income and expenses for the first year.",
+      "Work out how many months of costs you can cover before the business pays for itself."
+    ],
+    "note": "One page is enough to begin. Lenders and grant programs usually ask for a longer version later."
+  },
+  "structure": {
+    "title": "Choose a business structure",
+    "summary": "Sole proprietorship, LLC, corporation or nonprofit.",
+    "items": [
+      {
+        "lead": "Sole proprietorship:",
+        "text": "simplest to set up. You and the business are the same legal person, so you are personally responsible for its debts."
+      },
+      {
+        "lead": "Limited liability company (LLC):",
+        "text": "separates personal and business assets, with flexible tax treatment and modest paperwork."
+      },
+      {
+        "lead": "Corporation:",
+        "text": "suited to businesses that plan to raise investment or issue shares. More formal record keeping."
+      },
+      {
+        "lead": "Nonprofit:",
+        "text": "for organizations with a public or charitable purpose. Needs a board and a separate tax-exempt application."
+      }
+    ],
+    "note": "Your structure affects taxes and personal liability. An accountant or attorney can confirm the right choice for your situation."
+  },
+  "names": {
+    "title": "Pick and protect a business name",
+    "summary": "Check availability before you print anything.",
+    "items": [
+      "Search your state's business registry to see whether the name is already taken.",
+      "Search trademark records for names that are confusingly similar in your industry.",
+      "Check that a matching web domain and social handles are free.",
+      "Reserve the name if you are not ready to register yet.",
+      "Register a trade name if you will operate under a name other than the legal one."
+    ],
+    "note": "A registered business name does not automatically give you trademark rights."
+  },
+  "register": {
+    "title": "Register your business",
+    "summary": "Form the business and get your tax ID numbers.",
+    "items": [
+      "File formation documents with your state's business registry (not required for most sole proprietorships).",
+      "Name a registered agent who can receive legal mail at a street address.",
+      "Apply for a federal employer identification number. It is free and usually issued the same day.",
+      "Register with your state tax agency for the taxes that apply to you.",
+      "Keep copies of every confirmation. Banks and landlords will ask for them."
+    ],
+    "note": "Filing fees and processing times vary by state and by structure."
+  },
+  "licenses": {
+    "title": "Licenses and permits",
+    "summary": "What you need depends on your industry and your address.",
+    "items": [
+      "List every activity your business performs, including selling food, serving alcohol, building work or personal care.",
+      "Check state licensing boards for professional and trade licenses.",
+      "Ask your city or county clerk about a local business license and zoning approval.",
+      "Schedule any inspections (health, fire, building) before your opening date.",
+      "Record renewal dates. Many permits expire every one or two years."
+    ],
+    "note": "Operating without a required license can lead to fines or closure, so confirm before you open."
+  },
+  "taxes": {
+    "title": "Understand your tax obligations",
+    "summary": "Income, sales and payroll taxes at a glance.",
+    "items": [
+      {
+        "lead": "Income tax:",
+        "text": "how profit is taxed depends on your business structure."
+      },
+      {
+        "lead": "Sales tax:",
+        "text": "if you sell taxable goods or services, collect it from customers and send it in on a regular schedule."
+      },
+      {
+        "lead": "Payroll taxes:",
+        "text": "withheld from employee pay and matched by the employer."
+      },
+      {
+        "lead": "Estimated payments:",
+        "text": "many owners pay income tax quarterly rather than once a year."
+      }
+    ],
+    "note": "Open a separate bank account for the business. Clean records make every filing easier."
+  },
+  "location": {
+    "title": "Choose a location",
+    "summary": "Home, storefront or online each bring different rules.",
+    "items": [
+      "Confirm the address is zoned for your type of business before signing anything.",
+      "For a home business, check home-occupation rules on signage, customers and parking.",
+      "For a storefront, ask whether a certificate of occupancy is needed for your use.",
+      "Have a lease reviewed before you sign, especially repair and renewal terms."
+    ]
+  },
+  "insurance": {
+    "title": "Business insurance",
+    "summary": "Cover the risks that could close your doors.",
+    "items": [
+      {
+        "lead": "General liability:",
+        "text": "injuries or property damage involving customers."
+      },
+      {
+        "lead": "Property:",
+        "text": "equipment, inventory and your premises."
+      },
+      {
+        "lead": "Professional liability:",
+        "text": "mistakes in advice or services."
+      },
+      {
+        "lead": "Workers' compensation:",
+        "text": "generally required once you have employees."
+      },
+      {
+        "lead": "Commercial auto:",
+        "text": "vehicles used for business purposes."
+      }
+    ],
+    "note": "Landlords and larger clients often require proof of insurance before they will work with you."
+  },
+  "annual-report": {
+    "title": "File your annual report",
+    "summary": "A yearly check-in that keeps your business in good standing.",
+    "items": [
+      "Find your due date. It is often tied to the month your business was formed.",
+      "Confirm your business address, registered agent and the names of owners or officers.",
+      "Submit the report and pay the filing fee through your state's business registry.",
+      "Save the confirmation and set a reminder for next year."
+    ],
+    "note": "Missing the deadline can lead to late fees, and repeated misses can get a business dissolved."
+  },
+  "employers": {
+    "title": "Employer obligations",
+    "summary": "What to set up before your first hire starts.",
+    "items": [
+      "Register as an employer with your state tax and labor agencies.",
+      "Decide whether each worker is an employee or an independent contractor. The rules are strict.",
+      "Verify each new hire's eligibility to work and keep the form on file.",
+      "Set up payroll so that taxes are withheld and deposited on time.",
+      "Buy workers' compensation coverage and post the required workplace notices."
+    ],
+    "note": "Misclassifying an employee as a contractor is a common and costly mistake."
+  },
+  "funding": {
+    "title": "Find funding",
+    "summary": "Loans, grants and other ways to pay for growth.",
+    "items": [
+      {
+        "lead": "Bank and credit-union loans:",
+        "text": "best rates, but they need a track record and collateral."
+      },
+      {
+        "lead": "Government-backed loans:",
+        "text": "easier to qualify for because part of the loan is guaranteed."
+      },
+      {
+        "lead": "Microloans:",
+        "text": "small amounts from community lenders, often paired with coaching."
+      },
+      {
+        "lead": "Grants:",
+        "text": "do not need to be repaid, but are competitive and tied to a specific purpose."
+      }
+    ],
+    "note": "Each program has its own eligibility rules and deadline, so read the details before you apply.",
+    "linkLabel": "See the funding programs"
+  },
+  "support": {
+    "title": "Get one-on-one support",
+    "summary": "Talk through your questions with a business advisor.",
+    "intro": "Advisors can help you read a checklist, prepare a loan application or work out which agency handles your question. Sessions are free and confidential.",
+    "items": [
+      {
+        "lead": "Hours:",
+        "text": "Monday to Friday, 9 a.m. to 5 p.m."
+      },
+      {
+        "lead": "Before you call:",
+        "text": "have your business name, structure and the question you most need answered."
+      },
+      {
+        "lead": "Prefer email?",
+        "text": "Sign up for updates and reply to any message."
+      }
+    ],
+    "note": "Add your phone number, chat link or booking page here when you connect this page to your support team.",
+    "linkLabel": "Sign up for email updates"
+  }
+}

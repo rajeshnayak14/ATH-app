@@ -1,0 +1,29 @@
+{
+  "pageTitle": "Learn",
+  "label": "Guides",
+  "title": "Learn *the steps.*",
+  "lead": "Short, practical guides for each stage of owning a business. Open one to see what to do, or [build a checklist](/get-started) that picks the right ones for you.",
+  "filterLabel": "Filter guides by stage",
+  "all": "All",
+  "stages": {
+    "start": {
+      "label": "Start",
+      "blurb": "From idea to registered business."
+    },
+    "run": {
+      "label": "Run",
+      "blurb": "Stay licensed, insured and on time."
+    },
+    "hire": {
+      "label": "Hire",
+      "blurb": "Bring people on the right way."
+    },
+    "grow": {
+      "label": "Grow",
+      "blurb": "Find money and advice for the next step."
+    }
+  },
+  "searchLabel": "Search guides",
+  "shown": "Guides shown:",
+  "empty": "No guides match that search. Try a different word or choose All."
+}

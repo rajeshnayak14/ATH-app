@@ -1,0 +1,27 @@
+{
+  "pageTitle": "Funding",
+  "label": "Funding programs",
+  "title": "Find *funding.*",
+  "lead": "Grants, loans and tax credits for small businesses. Open a program to see who qualifies, what it pays for and how to apply.",
+  "filterLabel": "Filter programs by type",
+  "all": "All",
+  "types": {
+    "grant": "Grant",
+    "loan": "Loan",
+    "taxCredit": "Tax credit"
+  },
+  "status": {
+    "deadline": "Apply by",
+    "rolling": "Open all year",
+    "upcoming": "Opens"
+  },
+  "shown": "Programs shown:",
+  "empty": "No programs of this type are listed right now.",
+  "view": "View program",
+  "back": "All funding programs",
+  "offeredBy": "Offered by",
+  "contact": "Contact",
+  "goodToKnow": "Good to know",
+  "missingTitle": "We could not find that *program.*",
+  "missingText": "It may have closed or been renamed. The full list shows everything that is currently open."
+}

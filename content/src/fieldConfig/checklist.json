@@ -1,0 +1,277 @@
+{
+  "questions": {
+    "stage": {
+      "title": "Where are you with your business?",
+      "hint": "This decides which steps appear first.",
+      "options": {
+        "planning": {
+          "label": "Still planning",
+          "detail": "I have an idea and I am working out the details."
+        },
+        "starting": {
+          "label": "Setting up now",
+          "detail": "I am registering and getting ready to open."
+        },
+        "operating": {
+          "label": "Already open",
+          "detail": "I want to make sure nothing is missing."
+        },
+        "growing": {
+          "label": "Expanding",
+          "detail": "Adding staff, locations or new products."
+        }
+      }
+    },
+    "industry": {
+      "title": "What kind of business is it?",
+      "hint": "Pick the closest match.",
+      "options": {
+        "retail": {
+          "label": "Shops & retail",
+          "detail": "Selling goods in person."
+        },
+        "food": {
+          "label": "Food & drink",
+          "detail": "Preparing or serving food and beverages."
+        },
+        "services": {
+          "label": "Professional services",
+          "detail": "Consulting, design, care, wellness."
+        },
+        "trades": {
+          "label": "Trades & makers",
+          "detail": "Construction, repair, manufacturing, crafts."
+        },
+        "online": {
+          "label": "Online business",
+          "detail": "Selling mostly through a website or marketplace."
+        },
+        "other": {
+          "label": "Something else",
+          "detail": "I will check the general requirements."
+        }
+      }
+    },
+    "structure": {
+      "title": "Which business structure fits you?",
+      "hint": "Not decided yet? Choose the last option and we will add a step to compare them.",
+      "options": {
+        "sole": {
+          "label": "Sole proprietorship",
+          "detail": "Just me, the simplest setup."
+        },
+        "llc": {
+          "label": "LLC",
+          "detail": "Limited liability company."
+        },
+        "corp": {
+          "label": "Corporation",
+          "detail": "Shareholders, directors and officers."
+        },
+        "nonprofit": {
+          "label": "Nonprofit",
+          "detail": "A public or charitable purpose."
+        },
+        "unsure": {
+          "label": "Not sure yet",
+          "summary": "Structure undecided",
+          "detail": "Help me compare the options."
+        }
+      }
+    },
+    "employees": {
+      "title": "Will you have employees in the next 12 months?",
+      "hint": "Employees bring extra registration, tax and insurance steps.",
+      "options": {
+        "yes": {
+          "label": "Yes",
+          "summary": "With employees",
+          "detail": "I have staff or plan to hire."
+        },
+        "no": {
+          "label": "No",
+          "summary": "No employees",
+          "detail": "Only the owners will work in the business."
+        },
+        "unsure": {
+          "label": "Not sure",
+          "summary": "May hire later",
+          "detail": "I might use contractors or hire later."
+        }
+      }
+    },
+    "location": {
+      "title": "Where will you operate?",
+      "hint": "Zoning and local permits depend on your address.",
+      "options": {
+        "home": {
+          "label": "From home",
+          "detail": "A home office, kitchen or workshop."
+        },
+        "commercial": {
+          "label": "A commercial space",
+          "detail": "A shop, office, unit or warehouse."
+        },
+        "mobile": {
+          "label": "Online or mobile",
+          "detail": "No fixed premises, or I travel to customers."
+        }
+      }
+    }
+  },
+  "sections": {
+    "plan": "Plan your business",
+    "register": "Register and make it official",
+    "confirm": "Confirm your registration",
+    "licenses": "Licenses and permits",
+    "employees": "Employees",
+    "money": "Money and protection",
+    "standing": "Stay in good standing"
+  },
+  "tasks": {
+    "plan-write": {
+      "text": "Write a one-page business plan",
+      "note": "What you sell, who buys it and what it costs to run."
+    },
+    "plan-costs": {
+      "text": "Estimate startup costs and first-year cash flow",
+      "note": "Include deposits, licenses, equipment and a few months of running costs."
+    },
+    "plan-structure": {
+      "text": "Double-check that your chosen structure fits",
+      "note": "It affects your taxes and your personal liability."
+    },
+    "reg-name": {
+      "text": "Check that your business name is available",
+      "note": "Search the state registry and trademark records before you commit to it."
+    },
+    "form-sole": {
+      "text": "Register a trade name if you will not trade under your own name",
+      "note": "Sole proprietors usually do not file formation documents, but a trade name must be registered."
+    },
+    "form-llc": {
+      "text": "File formation documents for your LLC",
+      "note": "Write an operating agreement at the same time, even if you are the only member."
+    },
+    "form-corp": {
+      "text": "File articles of incorporation and adopt bylaws",
+      "note": "Hold a first board meeting and record who the officers are."
+    },
+    "form-nonprofit": {
+      "text": "File nonprofit formation documents and apply for tax-exempt status",
+      "note": "These are two separate applications, and the second can take several months."
+    },
+    "form-unsure": {
+      "text": "Choose a business structure before you register",
+      "note": "Compare liability, taxes and paperwork for each option."
+    },
+    "reg-taxid": {
+      "text": "Get a tax ID number for the business",
+      "note": "It is free, and banks will ask for it when you open an account."
+    },
+    "reg-state": {
+      "text": "Register for state and local taxes",
+      "note": "Which taxes apply depends on what you sell and whether you have staff."
+    },
+    "chk-record": {
+      "text": "Review your registration record for out-of-date details",
+      "note": "Check the business address, registered agent and the names of owners or officers."
+    },
+    "chk-taxes": {
+      "text": "Confirm you are registered for every tax that applies",
+      "note": "New products, new states or new staff can add obligations."
+    },
+    "ind-retail": {
+      "text": "Get a sales tax certificate before your first sale",
+      "note": "You need it to collect tax from customers and to buy stock from wholesalers."
+    },
+    "ind-food": {
+      "text": "Apply for a food service permit and book a health inspection",
+      "note": "Most kitchens also need a certified food safety manager on staff."
+    },
+    "ind-services": {
+      "text": "Check whether your profession needs a license or certification",
+      "note": "Licensing boards cover fields such as accounting, cosmetology, childcare and health."
+    },
+    "ind-trades": {
+      "text": "Confirm trade licensing and contractor registration",
+      "note": "Requirements often differ for electrical, plumbing, HVAC and home-improvement work."
+    },
+    "ind-online": {
+      "text": "Find out where you must collect sales tax on online orders",
+      "note": "Selling into other states can create tax obligations there once you pass a sales threshold."
+    },
+    "ind-other": {
+      "text": "Look up the licenses that apply to your business activity",
+      "note": "Start with your state licensing boards, then ask your city or county clerk."
+    },
+    "loc-home": {
+      "text": "Check home-occupation zoning rules for your address",
+      "note": "Rules often limit signage, customer visits, employees and parking."
+    },
+    "loc-commercial": {
+      "text": "Confirm zoning and occupancy approval before signing a lease",
+      "note": "Ask whether a certificate of occupancy is required for your use of the space."
+    },
+    "loc-mobile": {
+      "text": "Check permits for each town you operate in",
+      "note": "Mobile vendors and service providers may need a separate local license in every municipality."
+    },
+    "lic-renew": {
+      "text": "Record every license renewal date",
+      "note": "Many permits expire every one or two years."
+    },
+    "emp-register": {
+      "text": "Register as an employer for payroll taxes",
+      "note": "Do this before the first payday."
+    },
+    "emp-verify": {
+      "text": "Verify work eligibility for each new hire",
+      "note": "Keep the completed form on file."
+    },
+    "emp-comp": {
+      "text": "Set up workers' compensation insurance",
+      "note": "Generally required as soon as you have employees."
+    },
+    "emp-notices": {
+      "text": "Display the required workplace notices",
+      "note": "Check the Updates page for the latest versions."
+    },
+    "emp-classify": {
+      "text": "Learn the difference between employees and contractors",
+      "note": "Getting the classification wrong is a common and costly mistake."
+    },
+    "money-bank": {
+      "text": "Open a separate business bank account",
+      "note": "Keeping business and personal money apart makes taxes far simpler."
+    },
+    "money-insurance": {
+      "text": "Choose business insurance",
+      "note": "Start with general liability, then add cover for your specific risks."
+    },
+    "money-growth": {
+      "text": "Look into loans and grants for expansion",
+      "note": "Have two years of financial statements ready before you apply."
+    },
+    "money-funding": {
+      "text": "Explore funding options",
+      "note": "Compare loans, microloans and grants."
+    },
+    "keep-report": {
+      "text": "File your annual report on time",
+      "note": "Set a reminder a month before the due date."
+    },
+    "keep-calendar": {
+      "text": "Add tax deadlines to your calendar",
+      "note": "Include quarterly estimated payments if they apply to you."
+    },
+    "keep-expand": {
+      "text": "Update your registrations when you add a location or a new line of business",
+      "note": "New premises may need their own permits and tax registrations."
+    },
+    "keep-advisor": {
+      "text": "Talk to an advisor if you get stuck",
+      "note": "Free and confidential, on weekdays."
+    }
+  }
+}

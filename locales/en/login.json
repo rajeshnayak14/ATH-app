@@ -1,0 +1,15 @@
+{
+  "pageTitle": "Log in",
+  "label": "Account",
+  "title": "Log in",
+  "alt": "New here? [Build your guide](/get-started). No account needed.",
+  "sideTitle": "What an account *gives you.*",
+  "benefits": [
+    "Your checklist on any device, not just this one",
+    "Reminders before annual report and permit renewal dates",
+    "Updates filtered to your industry and location",
+    "A record of the guides you have already finished"
+  ],
+  "sideText": "You can use every guide and the checklist without logging in. Progress is kept in this browser until you clear it.",
+  "sideLink": "Start without an account"
+}

@@ -1,0 +1,23 @@
+{
+  "pageTitle": "Get started",
+  "label": "Get started",
+  "title": "Your *personalized* guide.",
+  "lead": "Five questions, about two minutes. You will get a checklist that fits your business, and your progress is saved on this device.",
+  "step": "Step",
+  "next": "Next",
+  "back": "Back",
+  "build": "Build my guide",
+  "error": "Choose an option to continue.",
+  "checklist": {
+    "label": "Built from your answers",
+    "title": "Your checklist",
+    "answers": "Your answers",
+    "print": "Print",
+    "change": "Change answers",
+    "tasksDone": "Tasks done",
+    "readGuide": "Read the guide",
+    "saved": "Progress is saved in this browser only.",
+    "startOver": "Start over",
+    "confirmReset": "Clear your answers and checklist progress?"
+  }
+}

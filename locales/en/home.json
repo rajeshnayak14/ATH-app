@@ -1,0 +1,118 @@
+{
+  "hero": {
+    "label": "Guides · Checklists · Updates",
+    "title": "Everything your business needs, *all in one place.*",
+    "lead": "Answer a few questions and get a step-by-step checklist built for your business: what to register, which permits to ask about, and what to file each year.",
+    "cta": "Get your personalized guide",
+    "ctaContinue": "Continue your guide",
+    "browse": "Browse all guides",
+    "tradesLabel": "Or start from your trade"
+  },
+  "sheet": {
+    "title": "Your checklist",
+    "meta": "2 of 4 done",
+    "rows": [
+      "Check your business name",
+      "File LLC formation papers",
+      "Book a health inspection",
+      "Register for payroll taxes"
+    ],
+    "stamp": "FREE TO USE ✦ NO ACCOUNT NEEDED ✦ TWO MINUTES ✦"
+  },
+  "trades": {
+    "retail": {
+      "title": "Shops & retail",
+      "hint": "Storefronts, boutiques, markets"
+    },
+    "food": {
+      "title": "Food & drink",
+      "hint": "Cafés, restaurants, food trucks"
+    },
+    "services": {
+      "title": "Professional services",
+      "hint": "Consulting, design, care"
+    },
+    "trades": {
+      "title": "Trades & makers",
+      "hint": "Contractors, repair, crafts"
+    }
+  },
+  "marquee": ["Plan", "Register", "License", "Insure", "Hire", "File", "Fund", "Grow"],
+  "services": {
+    "label": "Quick services",
+    "title": "The six things owners *ask for most.*",
+    "more": "View guide",
+    "items": {
+      "register": {
+        "title": "Business registration",
+        "text": "Form your business and get the tax IDs you need to operate."
+      },
+      "licenses": {
+        "title": "Licenses & permits",
+        "text": "Find out which approvals apply to your industry and location."
+      },
+      "names": {
+        "title": "Business names",
+        "text": "Check that a name is available, then reserve or register it."
+      },
+      "annualReport": {
+        "title": "File your annual report",
+        "text": "Keep your business in good standing with one yearly filing."
+      },
+      "employers": {
+        "title": "Employer obligations",
+        "text": "Payroll taxes, insurance and notices to handle before you hire."
+      },
+      "funding": {
+        "title": "Funding programs",
+        "text": "Grants, loans and tax credits that are open to small businesses."
+      }
+    }
+  },
+  "band": {
+    "label": "Saved on this device",
+    "title": "Keep your checklist *in one place.*",
+    "text": "Build your guide once and pick up where you left off. Your progress is saved as you tick off each task.",
+    "cta": "Create my guide",
+    "ctaOpen": "Open my guide",
+    "stamp": "START ✦ RUN ✦ HIRE ✦ GROW ✦ START ✦ RUN ✦ HIRE ✦ GROW ✦"
+  },
+  "news": {
+    "label": "Updates",
+    "title": "What's *new*",
+    "text": "Deadlines, funding and rule changes that affect small businesses.",
+    "cta": "View all updates"
+  },
+  "support": {
+    "label": "For more support",
+    "title": "Not sure *where to begin?*",
+    "text": "Start with a guided checklist, talk with an advisor, or [sign up for email updates](/updates#subscribe).",
+    "items": {
+      "guide": {
+        "title": "Your personalized guide",
+        "text": "Five quick questions turn into a checklist that fits your industry, structure and stage.",
+        "more": "Start now"
+      },
+      "advisor": {
+        "title": "One-on-one support",
+        "text": "Speak with a business advisor on weekdays between 9 a.m. and 5 p.m.",
+        "more": "How to reach us"
+      },
+      "updates": {
+        "title": "Business updates",
+        "text": "New funding rounds, filing deadlines and rule changes as they are announced.",
+        "more": "Read updates"
+      }
+    }
+  },
+  "partners": {
+    "label": "Brought to you by",
+    "names": {
+      "smallBusiness": "Office of Small Business",
+      "development": "Regional Development Fund",
+      "chamber": "Chamber Alliance",
+      "workforce": "Workforce Board",
+      "innovation": "Innovation Lab"
+    }
+  }
+}

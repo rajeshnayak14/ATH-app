@@ -1,0 +1,40 @@
+{
+  "siteTitle": "Start, run and grow your business",
+  "skipLink": "Skip to main content",
+  "homeLink": "Home page",
+  "topbar": {
+    "hours": "Advisors available Monday to Friday, 9 a.m. to 5 p.m.",
+    "updates": "Get updates"
+  },
+  "language": {
+    "label": "Language"
+  },
+  "nav": {
+    "label": "Main menu",
+    "learn": "Learn",
+    "funding": "Funding",
+    "updates": "Updates",
+    "login": "Log in",
+    "getStarted": "Get started",
+    "myGuide": "My guide",
+    "menu": "Menu",
+    "close": "Close"
+  },
+  "footer": {
+    "word": "Open for business.",
+    "about": "Plain-language help for every stage of owning a business, from the first idea to the tenth annual report.",
+    "label": "Footer menu",
+    "contact": "Contact an advisor",
+    "email": "Email updates",
+    "legal": "General information only, not legal or tax advice.",
+    "top": "Return to top"
+  },
+  "notFound": {
+    "pageTitle": "Page not found",
+    "label": "Error 404",
+    "title": "This page has *closed for the day.*",
+    "lead": "The address may be mistyped, or the page may have moved.",
+    "home": "Back to the home page",
+    "guides": "Browse all guides"
+  }
+}
