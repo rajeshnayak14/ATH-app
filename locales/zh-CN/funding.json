@@ -1,0 +1,27 @@
+{
+  "pageTitle": "资金",
+  "label": "资助计划",
+  "title": "寻找资金。",
+  "lead": "为小型企业提供补助金、贷款和税收抵免。打开项目页面，查看哪些人符合资格、资助范围以及如何申请。",
+  "filterLabel": "按类型筛选程序",
+  "all": "全部",
+  "types": {
+    "grant": "授予",
+    "loan": "贷款",
+    "taxCredit": "税收抵免"
+  },
+  "status": {
+    "deadline": "申请方式",
+    "rolling": "全年开放",
+    "upcoming": "打开"
+  },
+  "shown": "播放的节目：",
+  "empty": "目前没有此类项目列出。",
+  "view": "查看节目",
+  "back": "所有资助项目",
+  "offeredBy": "由……提供",
+  "contact": "接触",
+  "goodToKnow": "知道这个很有用",
+  "missingTitle": "我们找不到该程序。",
+  "missingText": "它可能已经关闭或更名了。完整列表显示了所有当前开放的场所。"
+}
