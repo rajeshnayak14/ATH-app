@@ -1,0 +1,40 @@
+{
+  "siteTitle": "Créez, gérez et développez votre entreprise",
+  "skipLink": "Passer au contenu principal",
+  "homeLink": "Page d'accueil",
+  "topbar": {
+    "hours": "Des conseillers sont disponibles du lundi au vendredi, de 9 h à 17 h.",
+    "updates": "Recevez les mises à jour"
+  },
+  "language": {
+    "label": "Langue"
+  },
+  "nav": {
+    "label": "Menu principal",
+    "learn": "Apprendre",
+    "funding": "Financement",
+    "updates": "Mises à jour",
+    "login": "Se connecter",
+    "getStarted": "Commencer",
+    "myGuide": "Mon guide",
+    "menu": "Menu",
+    "close": "Fermer"
+  },
+  "footer": {
+    "word": "Ouvert aux affaires.",
+    "about": "Une aide en langage clair pour chaque étape de la gestion d'une entreprise, de la première idée au dixième rapport annuel.",
+    "label": "Menu de pied de page",
+    "contact": "Contactez un conseiller",
+    "email": "Email updates",
+    "legal": "Informations générales uniquement, ne constituent pas un avis juridique ou fiscal.",
+    "top": "Retour en haut de page"
+  },
+  "notFound": {
+    "pageTitle": "Page introuvable",
+    "label": "Erreur 404",
+    "title": "Cette page est *fermée pour aujourd'hui*.",
+    "lead": "L'adresse est peut-être mal saisie, ou la page a peut-être été déplacée.",
+    "home": "Retour à la page d'accueil",
+    "guides": "Consultez tous les guides"
+  }
+}

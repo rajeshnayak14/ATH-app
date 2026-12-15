@@ -1,0 +1,29 @@
+{
+  "pageTitle": "Apprendre",
+  "label": "Guides",
+  "title": "Apprenez *les étapes*.",
+  "lead": "Des guides courts et pratiques pour chaque étape de la création d'une entreprise. Ouvrez-en un pour voir ce qu'il faut faire, ou [créez une checklist](/get-started) qui sélectionne les bons pour vous.",
+  "filterLabel": "Filtrer les guides par étape",
+  "all": "Tous",
+  "stages": {
+    "start": {
+      "label": "Commencer",
+      "blurb": "De l'idée à l'entreprise enregistrée."
+    },
+    "run": {
+      "label": "Courir",
+      "blurb": "Restez en règle : licences, assurances et ponctualité."
+    },
+    "hire": {
+      "label": "Embaucher",
+      "blurb": "Amener les gens sur le bon chemin."
+    },
+    "grow": {
+      "label": "Grandir",
+      "blurb": "Trouvez des financements et des conseils pour la prochaine étape."
+    }
+  },
+  "searchLabel": "Guides de recherche",
+  "shown": "Guides affichés :",
+  "empty": "Aucun guide ne correspond à cette recherche. Essayez un autre mot ou choisissez « Tout »."
+}
