@@ -1,0 +1,42 @@
+{
+  "storefront-grants": {
+    "title": "Les demandes de subventions pour l'amélioration des façades commerciales sont ouvertes pour l'hiver.",
+    "summary": "Des fonds de contrepartie pour la signalisation, l'éclairage et les améliorations en matière d'accessibilité sont disponibles pour les entreprises situées au rez-de-chaussée jusqu'à la fin du mois de janvier.",
+    "more": "Les candidats doivent fournir un bail en cours de validité ou une preuve de propriété, ainsi que deux devis d'entrepreneurs."
+  },
+  "online-seller-records": {
+    "title": "Les nouvelles règles de tenue de registres pour les vendeurs en ligne entreront en vigueur en janvier.",
+    "summary": "Les entreprises qui vendent via des places de marché devront conserver les registres de commandes et de paiements pendant une période plus longue.",
+    "more": "Exportez vos rapports de vente avant la fin de l'année afin d'éviter toute perte de données lors de l'archivage des anciennes données par les plateformes."
+  },
+  "year-end-webinar": {
+    "title": "Webinaire gratuit : clôturer vos comptes en fin d'année",
+    "summary": "Une séance d'une heure consacrée au rapprochement des comptes, à la collecte des documents fiscaux et à l'établissement du calendrier de l'année suivante.",
+    "more": "Un enregistrement sera partagé avec toutes les personnes inscrites."
+  },
+  "paid-leave-notice": {
+    "title": "Les employeurs doivent afficher une mise à jour de l'avis relatif aux congés payés sur le lieu de travail.",
+    "summary": "Une version révisée de l'avis expliquant les droits des employés en matière de congés remplace la version précédente.",
+    "more": "Imprimez le nouvel avis et affichez-le à un endroit où le personnel peut facilement le lire, ou partagez-le électroniquement avec les télétravailleurs."
+  },
+  "equipment-loans": {
+    "title": "Les prêts à faible taux d'intérêt pour l'achat d'équipement couvrent désormais les entreprises à domicile.",
+    "summary": "Le programme de prêt d'équipement a élargi ses critères d'admissibilité.",
+    "more": "Les entreprises à domicile ayant au moins un an d'historique de revenus peuvent désormais demander un financement pour l'achat d'outils, de machines et de logiciels."
+  },
+  "business-expo": {
+    "title": "Le salon des petites entreprises est de retour avec des séances de conseil gratuites",
+    "summary": "Rencontrez les prêteurs, le personnel chargé des licences et les autres propriétaires dans une même pièce.",
+    "more": "Des séances de conseil de vingt minutes peuvent être réservées le jour même et sont offertes selon le principe du premier arrivé, premier servi."
+  },
+  "registered-agent": {
+    "title": "Rappel : confirmez votre agent enregistré avant votre prochain rapport annuel",
+    "summary": "Les rapports sont rejetés lorsque l'agent inscrit a déménagé ou a démissionné.",
+    "more": "Vérifiez votre nom et votre adresse postale figurant dans votre dossier d'immatriculation et mettez-les à jour avant de déposer votre dossier."
+  },
+  "mentor-matching": {
+    "title": "Programme de jumelage de mentors acceptant de nouveaux propriétaires",
+    "summary": "Les nouveaux propriétaires, durant leurs deux premières années d'activité, peuvent être jumelés avec un mentor expérimenté du même secteur.",
+    "more": "Le programme se déroule sur six mois avec des bilans mensuels."
+  }
+}

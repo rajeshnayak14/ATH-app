@@ -1,0 +1,201 @@
+{
+  "plan": {
+    "title": "Rédigez un plan d'affaires simple",
+    "summary": "Déterminez ce que vous vendez, qui l'achète et combien cela coûte à gérer.",
+    "items": [
+      "Décrivez votre produit ou service en deux ou trois phrases.",
+      "Indiquez le nom de vos premiers clients et comment ils vous trouveront.",
+      "Liste des coûts de démarrage : équipement, dépôts, licences, stock et marketing.",
+      "Estimez les revenus et les dépenses mensuels pour la première année.",
+      "Calculez le nombre de mois de dépenses que vous pouvez couvrir avant que l'entreprise ne soit rentable."
+    ],
+    "note": "Une seule page suffit pour commencer. Les organismes de prêt et les programmes de subventions demandent généralement une version plus longue par la suite."
+  },
+  "structure": {
+    "title": "Choisissez une structure d'entreprise",
+    "summary": "Entreprise individuelle, SARL, société anonyme ou association à but non lucratif.",
+    "items": [
+      {
+        "lead": "Entreprise individuelle :",
+        "text": "Le plus simple à installer. Vous et l'entreprise constituez une seule et même personne juridique, vous êtes donc personnellement responsable de ses dettes."
+      },
+      {
+        "lead": "Société à responsabilité limitée (SARL) :",
+        "text": "Elle permet de séparer les actifs personnels et professionnels, avec un traitement fiscal flexible et des formalités administratives réduites."
+      },
+      {
+        "lead": "Corporation:",
+        "text": "Adapté aux entreprises qui prévoient de lever des fonds ou d'émettre des actions. Une tenue de registres plus formelle."
+      },
+      {
+        "lead": "À but non lucratif:",
+        "text": "pour les organisations à but public ou caritatif. Nécessite un conseil d'administration et une demande d'exonération fiscale distincte."
+      }
+    ],
+    "note": "Votre structure a une incidence sur vos impôts et votre responsabilité personnelle. Un comptable ou un avocat peut confirmer quel est le choix le plus adapté à votre situation."
+  },
+  "names": {
+    "title": "Choisissez et protégez un nom commercial",
+    "summary": "Vérifiez la disponibilité avant d'imprimer quoi que ce soit.",
+    "items": [
+      "Consultez le registre du commerce de votre État pour vérifier si le nom est déjà pris.",
+      "Recherchez dans les registres de marques les noms présentant une similitude susceptible de prêter à confusion dans votre secteur d'activité.",
+      "Vérifiez que le nom de domaine et les comptes sur les réseaux sociaux correspondants sont disponibles.",
+      "Réservez ce nom si vous n'êtes pas encore prêt(e) à vous inscrire.",
+      "Enregistrez un nom commercial si vous exercez votre activité sous un nom différent de votre nom légal."
+    ],
+    "note": "L'enregistrement d'un nom commercial ne vous confère pas automatiquement des droits de marque."
+  },
+  "register": {
+    "title": "Enregistrez votre entreprise",
+    "summary": "Créez votre entreprise et obtenez vos numéros d'identification fiscale.",
+    "items": [
+      "Déposez les documents de constitution auprès du registre du commerce de votre État (non requis pour la plupart des entreprises individuelles).",
+      "Désignez un agent enregistré qui peut recevoir le courrier juridique à une adresse postale.",
+      "Demandez un numéro d'identification d'employeur fédéral. Il est gratuit et généralement délivré le jour même.",
+      "Inscrivez-vous auprès de votre administration fiscale d'État pour connaître les impôts qui vous sont applicables.",
+      "Conservez une copie de chaque confirmation. Les banques et les propriétaires les demanderont."
+    ],
+    "note": "Les frais de dépôt et les délais de traitement varient selon l'État et la structure."
+  },
+  "licenses": {
+    "title": "licences et permis",
+    "summary": "Vos besoins dépendent de votre secteur d'activité et de votre adresse.",
+    "items": [
+      "Dressez la liste de toutes les activités de votre entreprise, y compris la vente de nourriture, le service d'alcool, les travaux de construction ou les soins personnels.",
+      "Consultez les organismes d'agrément de votre État pour obtenir les licences professionnelles et commerciales.",
+      "Renseignez-vous auprès du greffier de votre ville ou de votre comté concernant la licence commerciale locale et l'approbation du zonage.",
+      "Planifiez toutes les inspections (santé, incendie, bâtiment) avant votre date d'ouverture.",
+      "Dates de renouvellement enregistrées. De nombreux permis expirent tous les un ou deux ans."
+    ],
+    "note": "L’exploitation d’une entreprise sans licence requise peut entraîner des amendes ou la fermeture de son établissement ; assurez-vous donc de vérifier les informations avant d’ouvrir."
+  },
+  "taxes": {
+    "title": "Comprenez vos obligations fiscales",
+    "summary": "Aperçu des impôts sur le revenu, les ventes et les cotisations sociales.",
+    "items": [
+      {
+        "lead": "Impôt sur le revenu :",
+        "text": "La manière dont les bénéfices sont imposés dépend de la structure de votre entreprise."
+      },
+      {
+        "lead": "Taxe de vente :",
+        "text": "Si vous vendez des biens ou des services taxables, percevez la taxe auprès de vos clients et transférez-la régulièrement."
+      },
+      {
+        "lead": "Impôts sur les salaires :",
+        "text": "retenue sur le salaire de l'employé et complétée par une contribution équivalente de l'employeur."
+      },
+      {
+        "lead": "Paiements estimés :",
+        "text": "De nombreux propriétaires paient leurs impôts sur le revenu trimestriellement plutôt qu'une fois par an."
+      }
+    ],
+    "note": "Ouvrez un compte bancaire séparé pour l'entreprise. Des dossiers bien tenus facilitent tous les classements."
+  },
+  "location": {
+    "title": "Choisissez un emplacement",
+    "summary": "Que ce soit à domicile, en magasin ou en ligne, les règles sont différentes.",
+    "items": [
+      "Vérifiez que l'adresse est bien zonée pour votre type d'activité avant de signer quoi que ce soit.",
+      "Pour une entreprise à domicile, vérifiez la réglementation relative aux activités à domicile concernant la signalétique, la clientèle et le stationnement.",
+      "Pour un local commercial, demandez si un certificat d'occupation est nécessaire.",
+      "Faites examiner le bail avant de le signer, en particulier les clauses relatives aux réparations et au renouvellement."
+    ]
+  },
+  "insurance": {
+    "title": "Assurance entreprise",
+    "summary": "Couvrez les risques qui pourraient vous contraindre à fermer vos portes.",
+    "items": [
+      {
+        "lead": "Responsabilité civile générale :",
+        "text": "blessures ou dommages matériels impliquant des clients."
+      },
+      {
+        "lead": "Propriété:",
+        "text": "votre équipement, vos stocks et vos locaux."
+      },
+      {
+        "lead": "Responsabilité professionnelle :",
+        "text": "erreurs dans les conseils ou les services."
+      },
+      {
+        "lead": "Indemnisation des travailleurs :",
+        "text": "généralement requis une fois que vous avez des employés."
+      },
+      {
+        "lead": "Véhicule commercial :",
+        "text": "véhicules utilisés à des fins professionnelles."
+      }
+    ],
+    "note": "Les propriétaires et les clients plus importants exigent souvent une preuve d'assurance avant de travailler avec vous."
+  },
+  "annual-report": {
+    "title": "Déposez votre rapport annuel",
+    "summary": "Un bilan annuel qui permet de maintenir votre entreprise en bonne position.",
+    "items": [
+      "Trouvez votre date d'échéance. Il est souvent lié au mois de création de votre entreprise.",
+      "Veuillez confirmer l'adresse de votre entreprise, le nom de votre agent enregistré et les noms des propriétaires ou des dirigeants.",
+      "Déposez le rapport et payez les frais de dépôt auprès du registre du commerce de votre État.",
+      "Conservez la confirmation et programmez un rappel pour l'année prochaine."
+    ],
+    "note": "Le non-respect des délais peut entraîner des frais de retard, et des manquements répétés peuvent entraîner la dissolution d'une entreprise."
+  },
+  "employers": {
+    "title": "Obligations de l'employeur",
+    "summary": "Que faut-il mettre en place avant l'arrivée de votre premier employé ?",
+    "items": [
+      "Inscrivez-vous comme employeur auprès des agences fiscales et du travail de votre État.",
+      "Déterminez si chaque travailleur est un employé ou un entrepreneur indépendant. Les règles sont strictes.",
+      "Vérifiez l'admissibilité au travail de chaque nouvel employé et conservez le formulaire dans vos dossiers.",
+      "Mettez en place un système de paie permettant de retenir et de verser les impôts à temps.",
+      "Souscrivez une assurance contre les accidents du travail et affichez les avis obligatoires sur le lieu de travail."
+    ],
+    "note": "Classer à tort un employé comme travailleur indépendant est une erreur courante et coûteuse."
+  },
+  "funding": {
+    "title": "Trouver des financements",
+    "summary": "Prêts, subventions et autres moyens de financer la croissance.",
+    "items": [
+      {
+        "lead": "Prêts bancaires et de coopératives de crédit :",
+        "text": "Ils proposent les meilleurs taux, mais ils exigent un historique de transactions et des garanties."
+      },
+      {
+        "lead": "Prêts garantis par l'État :",
+        "text": "Il est plus facile d'y prétendre car une partie du prêt est garantie."
+      },
+      {
+        "lead": "Microcrédits :",
+        "text": "De petits montants provenant de prêteurs communautaires, souvent associés à un accompagnement."
+      },
+      {
+        "lead": "Subventions :",
+        "text": "n'ont pas à être remboursées, mais sont compétitives et liées à un objectif précis."
+      }
+    ],
+    "note": "Chaque programme a ses propres critères d'admissibilité et sa propre date limite, alors lisez attentivement les détails avant de soumettre votre candidature.",
+    "linkLabel": "Consultez les programmes de financement"
+  },
+  "support": {
+    "title": "Bénéficiez d'un soutien personnalisé",
+    "summary": "Discutez de vos questions avec un conseiller d'affaires.",
+    "intro": "Les conseillers peuvent vous aider à lire une liste de contrôle, à préparer une demande de prêt ou à déterminer quel organisme est compétent pour traiter votre question. Les séances sont gratuites et confidentielles.",
+    "items": [
+      {
+        "lead": "Heures:",
+        "text": "Du lundi au vendredi, de 9h à 17h"
+      },
+      {
+        "lead": "Avant d'appeler :",
+        "text": "Indiquez le nom de votre entreprise, sa structure et la question à laquelle vous souhaitez le plus obtenir une réponse."
+      },
+      {
+        "lead": "Vous préférez le courrier électronique ?",
+        "text": "Inscrivez-vous pour recevoir les mises à jour et répondez à tous les messages."
+      }
+    ],
+    "note": "Ajoutez ici votre numéro de téléphone, votre lien de chat ou votre page de réservation lorsque vous connectez cette page à votre équipe d'assistance.",
+    "linkLabel": "Inscrivez-vous pour recevoir les mises à jour par courriel"
+  }
+}

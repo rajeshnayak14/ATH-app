@@ -1,0 +1,20 @@
+{
+  "pageTitle": "Mises à jour",
+  "label": "Mises à jour",
+  "title": "Quoi de neuf.*",
+  "lead": "Levées de fonds, dates limites de dépôt, événements et changements réglementaires qui affectent les petites entreprises, du plus récent au plus ancien.",
+  "filterLabel": "Filtrer les mises à jour par sujet",
+  "all": "Tous",
+  "categories": {
+    "grants": "Subventions et ressources",
+    "rules": "Règles et règlements",
+    "events": "Événements"
+  },
+  "shown": "Mises à jour affichées :",
+  "empty": "Aucune mise à jour dans cette catégorie pour le moment.",
+  "subscribe": {
+    "label": "Bulletin",
+    "title": "Recevez les mises à jour *par e-mail*.",
+    "text": "Un bref message lors de la publication d'une nouvelle date limite, d'une subvention ou d'un changement de règlement. Vous pouvez vous désabonner à tout moment."
+  }
+}

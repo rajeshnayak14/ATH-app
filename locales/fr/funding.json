@@ -1,0 +1,27 @@
+{
+  "pageTitle": "Financement",
+  "label": "Programmes de financement",
+  "title": "Trouver du *financement*.",
+  "lead": "Subventions, prêts et crédits d'impôt pour les petites entreprises. Ouvrez un programme pour savoir qui est admissible, ce qu'il couvre et comment postuler.",
+  "filterLabel": "Filtrer les programmes par type",
+  "all": "Tous",
+  "types": {
+    "grant": "Accorder",
+    "loan": "Prêt",
+    "taxCredit": "crédit d'impôt"
+  },
+  "status": {
+    "deadline": "Postuler par",
+    "rolling": "Ouvert toute l'année",
+    "upcoming": "S'ouvre"
+  },
+  "shown": "Programmes présentés :",
+  "empty": "Aucun programme de ce type n'est répertorié pour le moment.",
+  "view": "Voir le programme",
+  "back": "Tous les programmes de financement",
+  "offeredBy": "Offert par",
+  "contact": "Contact",
+  "goodToKnow": "Bon à savoir",
+  "missingTitle": "Nous n'avons pas pu trouver ce *programme*.",
+  "missingText": "Il a peut-être fermé ses portes ou a été renommé. La liste complète indique tout ce qui est actuellement ouvert."
+}
